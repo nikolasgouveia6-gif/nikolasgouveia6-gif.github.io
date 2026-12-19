@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Gerada por ferramentas/gerar_site.py a partir de docs/politica-de-privacidade-teste-fechado.md: NÃO edite aqui, edite o .md e rode o script.
+  Gerada por ferramentas/gerar_site.py a partir de docs/politica-proxima/com-medicao.md: NÃO edite aqui, edite o .md e rode o script.
   ANTES DE PUBLICAR, troque os campos marcados (em amarelo na página), nas duas línguas.
   Como publicar: docs/14-anuncios.md, "Publicar a política e o app-ads.txt".
 -->
@@ -64,29 +64,36 @@
 
 <section id="en" lang="en">
 <h1>Privacy policy — Snowboard Survivors</h1>
-<p class="data"><strong>Last updated:</strong> December 2, 2026</p>
+<p class="data"><strong>Last updated:</strong> December 19, 2026</p>
 <p>This policy explains what data the game Snowboard Survivors ("the game"), published by NKgouveia Studios ("we", "us"), uses, why, and what choices you have.</p>
+<p><strong>Who is responsible for your data:</strong> Nikolas Franklin Gouveia, an individual in Brazil who publishes games under the name NKgouveia Studios. In data protection law, this is the <strong>data controller</strong>: the person who decides why and how the game uses your data, and who answers for that use. To get in touch, see section 12.</p>
 <h2>Summary</h2>
 <ul>
-  <li>The game has <strong>no sign-up or login</strong> and <strong>no server of its own</strong>: we do not receive your personal data.</li>
-  <li>Your progress is <strong>stored on your device</strong>.</li>
+  <li>The game has <strong>no sign-up or login</strong> and <strong>no server of its own</strong>.</li>
+  <li>Your progress is <strong>stored on your device</strong>. Android's own backup may also keep a copy of it.</li>
   <li>The game shows <strong>ads from Google AdMob</strong>. To do so, Google collects some device data, as explained below.</li>
+  <li>The game sends <strong>usage statistics</strong> (how the game is played, such as how runs end and which ads are watched) to our analytics provider, <strong>PostHog</strong>, linked only to a random ID that <strong>changes every day</strong>. They never include your name, email, location or advertising ID. You can turn them off in <strong>Settings → Usage statistics</strong>.</li>
+  <li>If you tell the game you are under 18, ads are never personalized and usage statistics start turned off.</li>
   <li><strong>Purchases</strong> are processed by <strong>Google Play</strong>. We never see your card or payment details.</li>
   <li><strong>We do not sell your personal data.</strong></li>
 </ul>
-<h2>1. What stays on your device</h2>
+<h2>1. What the game stores on your device</h2>
 <p>The game stores on the device itself:</p>
 <ul>
-  <li>your progress: distance record, coins, workshop upgrades, heroes and tricks unlocked, campaign stars, number of runs, the day you last opened the daily chest, and your settings (sound, music, vibration and language);</li>
-  <li>what you bought in the shop and the purchase confirmation codes sent by Google Play. The game uses them to deliver each purchase only once and to restore purchases.</li>
+  <li>your progress: distance record, coins and materials, upgrades, gear, heroes, weapons and tricks, stages and chapters, energy, the tutorial, number of runs, and daily counts, such as the days you opened the game or a chest and the ads you watched that day;</li>
+  <li>what you bought in the shop, what each purchase gave you, and the purchase confirmation codes sent by Google Play. The game uses them to deliver each purchase only once and to restore purchases;</li>
+  <li>your settings (such as sound, music, vibration, language and usage statistics);</li>
+  <li>the year of birth you entered the first time you opened the game. The game uses it only to show ads suited to your age and to set how usage statistics start: always off for players under 13 (section 9). It stays only on your device, in a file of its own that Android's backup does not copy, and it is never sent: not the year, your age or your age range, not even in the usage statistics;</li>
+  <li>the usage statistics waiting to be sent, the random ID of the day, and what they are built from: the date you installed the game, counts and a random number that is never sent (see "Usage statistics").</li>
 </ul>
-<p>This data is <strong>not sent to us</strong>.</p>
+<p>Apart from the usage statistics, this data is <strong>not sent to us</strong>. Android's backup may copy the progress file to your Google account (section 5).</p>
 <h2>2. Ads (Google AdMob)</h2>
 <p>The game shows ads through Google's Mobile Ads SDK (AdMob):</p>
 <ul>
-  <li><strong>rewarded ads</strong>, which you choose to watch: to revive, double the coins from a run, open the daily chest, earn workshop upgrades, try the Extra Shot, or unlock or try a hero. Saying no does not hold you back in the game;</li>
-  <li><strong>ads at the end of a run</strong>: from your 4th run on, at most once every 2 runs and at least 3 minutes apart, and never during a run. Players who buy "Remove ads" no longer see them.</li>
+  <li><strong>rewarded ads</strong>, which you choose to watch: to revive, double the coins from a run, open the witch's chests, earn workshop upgrades or reroll the cards you are offered. Saying no does not hold you back in the game;</li>
+  <li><strong>ads at the end of a run</strong>: from your 4th run on, at most once every 2 runs and at least 3 minutes apart. There are at most 3 a day in chapters and 3 a day on the Endless Slope. They never play during a run or right after you lose a chapter. If you have bought anything in the shop, including "Remove ads", you do not see them.</li>
 </ul>
+<p><strong>During the test phase,</strong> the game uses Google's test ads, so the ads you see are samples. The AdMob SDK still works as described below.</p>
 <p>To show and measure ads and to protect them against fraud, <strong>the AdMob SDK automatically collects and shares</strong> with Google:</p>
 <ul>
   <li>your IP address, which may indicate your approximate location;</li>
@@ -96,77 +103,122 @@
 </ul>
 <p>This data is <strong>encrypted in transit</strong>. Google may process it in other countries, including the United States, and handles it under its own privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. How Google uses data from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 <p>The game itself does not ask for your location, contacts, photos, microphone or any other permission to read your personal data.</p>
+<h2>Usage statistics</h2>
+<p>To learn what to improve in the game (where players get stuck, how long a run lasts, what ends it, and whether the game runs smoothly on each phone), the game records how it is played and sends these records to <strong>PostHog</strong> (PostHog, Inc., 2261 Market St., #4008, San Francisco, CA 94114, United States), which processes them only on our behalf.</p>
+<ul>
+  <li><strong>What is sent:</strong> game events, such as the first time the game opens (with the game's language), sessions starting and ending, the tutorial steps, runs and chapters starting and ending (your hero, trick and upgrades, the time, distance, level, wave, coins and what ended the run), leaving the game in the middle of a run and coming back to it (the chapter, wave, time and hero), the cards offered and chosen, powers used, energy spent and earned, chests opened, gear and materials earned and upgraded, workshop upgrades, heroes unlocked, shop and damage screens opened, settings changed, ads watched, purchases (only the product and whether the purchase was completed, cancelled, pending or failed), frame rate and memory use during a run (with your phone's memory size as a range and the graphics quality), and the type of errors that happen. Each event carries its date and time, the game version, the platform, the date you installed the game and how many days have passed since then. Counts that add up over the days, such as how many runs you have played, are sent as ranges (for example, "6-10"), not exact numbers.</li>
+  <li><strong>What is not sent:</strong> your name, email, contacts, location, advertising ID, device ID, phone model, payment details, age, age range or year of birth. The game does not record your screen and does not capture taps or screens automatically: it sends only the events above.</li>
+  <li><strong>The ID:</strong> a random number created by the game that <strong>changes every day</strong>. It is not linked to your name, to your Google account or to your device, and <strong>we do not link records from different days to you</strong>.</li>
+  <li><strong>When:</strong> the records stay on your device during a run and are sent in batches only at the end of a run and when you leave the game.</li>
+  <li><strong>Where and for how long:</strong> PostHog stores them in the European Union (Frankfurt) for up to 1 year. Like any internet connection, the records reach PostHog from your IP address; PostHog is set to discard it and not to estimate your location from it.</li>
+  <li><strong>Your choice:</strong> in the United Kingdom, the European Economic Area and Switzerland, the game asks for your permission before sending any. Elsewhere, they start turned on if you are 18 or over (section 9). You can turn off <strong>Usage statistics</strong> in the game settings at any time: nothing more is recorded or sent, and the records still waiting on your device are deleted.</li>
+  <li>We do not use these statistics for advertising, and we do not sell or share them.</li>
+</ul>
 <h2>3. Your choices about ads</h2>
 <ul>
   <li><strong>United Kingdom, European Economic Area and Switzerland:</strong> the game asks for your consent before your data is used for personalized ads, through Google's consent message. Without consent, Google may still show limited or non-personalized ads. You can change your choice at any time with <strong>Privacy Settings</strong>, in the menu on the home screen.</li>
   <li><strong>United States:</strong> depending on your state, you have the right to opt out of the "sale" or "sharing" of your personal information for targeted advertising. Open the menu on the home screen, tap <strong>Privacy Settings</strong> and choose "Do Not Sell or Share My Personal Information".</li>
   <li>Privacy Settings appears in the menu where the law requires it.</li>
   <li><strong>Anywhere:</strong> you can delete or reset your advertising ID in your Android settings (usually <em>Settings &gt; Google &gt; Ads</em> or <em>Settings &gt; Privacy &gt; Ads</em>). Without it, ads are no longer personalized.</li>
-  <li><strong>No ads at the end of runs:</strong> the "Remove ads" purchase in the game's shop.</li>
+  <li><strong>No ads at the end of runs:</strong> any purchase in the game's shop turns them off, including "Remove ads". The game checks the purchases saved with your progress (section 1).</li>
 </ul>
 <h2>4. Purchases (Google Play)</h2>
-<p>In-game purchases (coin packs, heroes, tricks, the coin doubler and remove ads) are made through <strong>Google Play's billing system</strong>:</p>
+<p>In-game purchases (the starter offer, coin packs, gear packs, tricks and a second trick slot, the coin doubler and remove ads) are made through <strong>Google Play's billing system</strong>:</p>
 <ul>
   <li>Google processes the payment, under the Google Play terms and privacy policy;</li>
   <li><strong>we do not receive</strong> your card number, your name or your payment details;</li>
-  <li>the game only receives from Google a confirmation of the purchase (which product and a purchase code) and keeps it on the device, as described in section 1.</li>
+  <li>the game only receives from Google a confirmation of the purchase (which product and a purchase code) and keeps it as described in section 1.</li>
 </ul>
-<p>Nothing sold in the shop is random.</p>
+<p>Nothing sold in the shop is random: a gear pack shows its pieces, and you choose the slot before paying.</p>
+<p>Usage statistics record which product was bought and whether the purchase was completed, cancelled, pending or failed, never your payment details.</p>
 <p>Because purchases go through Google Play, the game also starts Google Play Games services when it opens. The game does not sign you in and does not receive your Play Games profile. Google may collect diagnostic and usage data about these services under its own privacy policy.</p>
-<h2>5. How long data is kept, and how to delete it</h2>
+<h2>5. Android backup</h2>
+<p>If backup is turned on in your phone's settings, Android may copy the game's progress file (your progress, settings and purchase records, as in section 1) to your Google account from time to time, and put it back when you reinstall the game or set up a new phone.</p>
 <ul>
-  <li><strong>Game data</strong> stays on your device until you uninstall the game or clear its data in your Android settings. Android's own backup may keep a copy in your Google account; you can manage it in your Android settings.</li>
-  <li><strong>We keep no copy</strong> of your data, so there is nothing on our side to delete. You can still write to us with any request.</li>
-  <li><strong>Data collected by Google</strong> for ads and payments is kept and deleted under Google's policies. See the tools at <a href="https://myaccount.google.com">https://myaccount.google.com</a> and section 3 above.</li>
+  <li><strong>Only that file</strong> is included. Your year of birth, the usage statistics and the game's logs are left out.</li>
+  <li>On Android 9 or newer, with a screen lock, Google encrypts this backup with your PIN, pattern or password. Google stores it under its own privacy policy, and <strong>we never receive it</strong>.</li>
+  <li>You can turn backup on or off in your Android settings (usually <em>Settings &gt; Google &gt; Backup</em> or <em>Settings &gt; System &gt; Backup</em>).</li>
 </ul>
-<h2>6. Legal bases (United Kingdom and EEA)</h2>
+<h2>6. How long data is kept, and how to delete it</h2>
 <ul>
-  <li><strong>Consent:</strong> personalized ads. You can withdraw it at any time with Privacy Settings.</li>
+  <li><strong>Game data</strong> stays on your device until you uninstall the game or clear its data in your Android settings.</li>
+  <li><strong>Android's backup</strong> stays in your Google account under Android's rules, and you manage it in your Android settings (section 5).</li>
+  <li>Apart from the usage statistics, <strong>we keep no copy</strong> of your data, so there is nothing else on our side to delete. You can still write to us with any request.</li>
+  <li><strong>Usage statistics</strong> are kept by PostHog for up to 1 year and then deleted. Because their ID changes every day and is not linked to your name or account, we cannot reliably tell which records are yours to delete them. Turning off Usage statistics stops the collection and deletes the records waiting on your device.</li>
+  <li><strong>Data collected by Google</strong> for ads, payments and Play Games is kept and deleted under Google's policies. See the tools at <a href="https://myaccount.google.com">https://myaccount.google.com</a> and section 3 above.</li>
+</ul>
+<h2>7. Legal bases</h2>
+<p><strong>United Kingdom and EEA:</strong></p>
+<ul>
+  <li><strong>Consent:</strong> personalized ads, which you can withdraw at any time with Privacy Settings; and usage statistics, which the game asks for before sending any and which you can turn off at any time in <strong>Settings → Usage statistics</strong>.</li>
   <li><strong>Contract:</strong> delivering and restoring your purchases.</li>
   <li><strong>Legitimate interests:</strong> non-personalized ads that keep the game free, and protecting ads against fraud.</li>
 </ul>
-<h2>7. Your rights</h2>
+<p><strong>Brazil (LGPD, Law No. 13,709/2018):</strong></p>
+<ul>
+  <li><strong>Legitimate interests</strong> (article 7, IX): showing the ads that keep the game free, with the data the AdMob SDK collects (section 2), and protecting ads against fraud. You can object at any time by deleting or resetting your advertising ID (section 3) or by writing to us.</li>
+  <li><strong>Legitimate interests</strong> (article 7, IX): usage statistics, to improve the game (see "Usage statistics"). You can object at any time by turning off <strong>Settings → Usage statistics</strong>.</li>
+  <li><strong>Performance of a contract</strong> (article 7, V): delivering and restoring your purchases.</li>
+</ul>
+<h2>8. Your rights</h2>
 <p>Depending on where you live (for example, under the UK GDPR, the EU GDPR, US state privacy laws such as California's, or Brazil's LGPD), you may have the right to access, correct, delete or receive a copy of your data, to object to or restrict its use, to withdraw consent, and to opt out of targeted advertising. We will not treat you differently for using these rights.</p>
 <ul>
-  <li>Since <strong>we keep none of your data outside your device</strong>, the game's data is under your control (section 5), and the data collected by Google is managed with Google's tools.</li>
+  <li><strong>In Brazil</strong> (LGPD, article 18), you can ask us to confirm whether we process your data; to access, correct, anonymize, block or delete it; to port it; to know with whom it is shared; and to revoke your consent. You can also object to processing based on legitimate interests, as the law provides. Requests are free of charge.</li>
+  <li>Apart from the usage statistics, which are linked only to an ID that changes every day (see "Usage statistics"), <strong>we keep none of your data ourselves</strong>: the game's data is under your control, on your device and, if backup is on, in your Google account (sections 5 and 6), and the data collected by Google is managed with Google's tools.</li>
   <li>For any request or question, write to the contact below.</li>
-  <li>In the United Kingdom, you can complain to the Information Commissioner's Office (<a href="https://ico.org.uk">https://ico.org.uk</a>). In the EEA, you can complain to your local data protection authority, and in Brazil, to the ANPD.</li>
+  <li>In the United Kingdom, you can complain to the Information Commissioner's Office (<a href="https://ico.org.uk">https://ico.org.uk</a>). In the EEA, you can complain to your local data protection authority. In Brazil, you can petition the ANPD (the national data protection authority) and consumer protection bodies.</li>
 </ul>
-<h2>8. Children</h2>
-<p>The game is not directed to children under 13, and we do not knowingly collect personal information from them. Google also applies its own protections to ads for Google Accounts of users under 18. If you are a parent or guardian and believe a child has sent us personal information, contact us below.</p>
-<h2>9. Security</h2>
-<p>The game does not send your data to servers of ours. The ads SDK and Google Play communicate with Google over encrypted connections.</p>
-<h2>10. Changes to this policy</h2>
+<h2>9. Children</h2>
+<p>The game is made for players aged 13 and over, but we know younger players may find it. When you first open the game, it asks your year of birth, without suggesting an answer, so that it can show ads suited to your age and keep usage statistics off for players under 13. The game works the same whatever you answer, and the year stays only on your device (section 1).</p>
+<ul>
+  <li><strong>Under 13:</strong> ads are never personalized and the advertising ID is not used (Google's treatment for children), usage statistics stay off, and we do not knowingly collect personal information from you.</li>
+  <li><strong>13 to 17:</strong> ads are never personalized, and usage statistics start turned off. You can turn them on in <strong>Settings → Usage statistics</strong>.</li>
+  <li>Google also applies its own protections to ads for Google Accounts of users under 18.</li>
+  <li><strong>In Brazil</strong> (LGPD, article 14), the best interest of children and adolescents comes first. We do not build profiles of anyone, and playing does not depend on giving us any personal data.</li>
+  <li>If you are a parent or guardian and believe a child has sent us personal information, contact us below.</li>
+</ul>
+<h2>10. Security</h2>
+<p>The game has no server of its own. The usage statistics go to PostHog over an encrypted connection (HTTPS). The ads SDK, Google Play and Google Play Games communicate with Google over encrypted connections.</p>
+<h2>11. Changes to this policy</h2>
 <p>If the game changes how it uses data, this page will be updated before the change reaches the game, and the date at the top will change.</p>
-<h2>11. Contact</h2>
-<p>NKgouveia Studios, Brazil — NKgouveia2026@gmail.com</p>
+<h2>12. Contact</h2>
+<p><strong>Data controller</strong> (the person responsible for your data): Nikolas Franklin Gouveia, an individual in Brazil who publishes games under the name NKgouveia Studios.</p>
+<p><strong>Email:</strong> NKgouveia2026@gmail.com</p>
+<p>This email is also the channel for requests about your personal data under the LGPD.</p>
 </section>
 
 <section id="pt" lang="pt-BR">
 <h1>Política de privacidade — Snowboard Survivors</h1>
-<p class="data"><strong>Última atualização:</strong> 2 de dezembro de 2026</p>
+<p class="data"><strong>Última atualização:</strong> 19 de dezembro de 2026</p>
 <p>Esta política explica quais dados o jogo Snowboard Survivors ("o jogo"), publicado por NKgouveia Studios ("nós"), usa, por que usa e o que você pode escolher.</p>
+<p><strong>Quem responde pelos seus dados:</strong> Nikolas Franklin Gouveia, pessoa física no Brasil, que publica jogos com o nome NKgouveia Studios. Na lei, é o <strong>controlador</strong> dos dados: quem decide por que e como o jogo usa os seus dados, e quem responde por esse uso. O contato está no item 12.</p>
 <h2>Resumo</h2>
 <ul>
-  <li>O jogo <strong>não tem cadastro nem login</strong> e <strong>não tem servidor próprio</strong>: nós não recebemos seus dados pessoais.</li>
-  <li>Seu progresso fica <strong>guardado no seu aparelho</strong>.</li>
+  <li>O jogo <strong>não tem cadastro nem login</strong> e <strong>não tem servidor próprio</strong>.</li>
+  <li>Seu progresso fica <strong>guardado no seu aparelho</strong>. O backup do próprio Android também pode guardar uma cópia dele.</li>
   <li>O jogo mostra <strong>anúncios do Google AdMob</strong>. Para isso, o Google coleta alguns dados do aparelho, como explicado abaixo.</li>
+  <li>O jogo manda <strong>estatísticas de uso</strong> (como o jogo é jogado, como as partidas acabam, que anúncios são vistos) para o nosso serviço de análise, o <strong>PostHog</strong>, ligadas só a um número aleatório que <strong>muda todo dia</strong>. Elas nunca levam seu nome, e-mail, localização ou identificador de publicidade. Você pode desligar em <strong>Ajustes → Medição de uso</strong>.</li>
+  <li>Se você disser ao jogo que tem menos de 18 anos, os anúncios nunca são personalizados e a medição de uso começa desligada.</li>
   <li>As <strong>compras</strong> são processadas pelo <strong>Google Play</strong>. Nós não vemos o seu cartão nem os seus dados de pagamento.</li>
   <li><strong>Nós não vendemos seus dados pessoais.</strong></li>
 </ul>
-<h2>1. O que fica no seu aparelho</h2>
+<h2>1. O que o jogo guarda no seu aparelho</h2>
 <p>O jogo guarda no próprio aparelho:</p>
 <ul>
-  <li>o progresso: recorde de distância, moedas, melhorias da oficina, heróis e manobras liberados, estrelas da campanha, número de partidas, o dia em que você abriu o baú diário e os ajustes (som, música, vibração e idioma);</li>
-  <li>o que foi comprado na loja e os códigos de confirmação das compras enviados pelo Google Play. O jogo usa esses códigos para entregar cada compra uma vez só e para restaurar as compras.</li>
+  <li>o progresso: recorde de distância, moedas e materiais, melhorias, equipamento, heróis, armas e manobras, fases e capítulos, energia, o tutorial, número de partidas e as contagens do dia, como os dias em que você abriu o jogo ou um baú e os anúncios que viu naquele dia;</li>
+  <li>o que foi comprado na loja, o que cada compra entregou e os códigos de confirmação das compras enviados pelo Google Play. O jogo usa esses dados para entregar cada compra uma vez só e para restaurar as compras;</li>
+  <li>os ajustes (como som, música, vibração, idioma e medição de uso);</li>
+  <li>o ano de nascimento que você digitou na primeira vez que abriu o jogo. O jogo o usa só para mostrar anúncios adequados à sua idade e para definir como a medição de uso começa: sempre desligada para menores de 13 anos (item 9). Ele fica só no aparelho, num arquivo próprio que o backup do Android não copia, e nunca é enviado: nem o ano, nem a sua idade, nem a sua faixa de idade, nem nas estatísticas de uso;</li>
+  <li>as estatísticas de uso que esperam o envio, o número aleatório do dia e o que elas usam: a data em que você instalou o jogo, contagens e um número sorteado que nunca é enviado (veja "Estatísticas de uso").</li>
 </ul>
-<p>Esses dados <strong>não são enviados para nós</strong>.</p>
+<p>Fora as estatísticas de uso, esses dados <strong>não são enviados para nós</strong>. O backup do Android pode copiar o arquivo do progresso para a sua conta Google (item 5).</p>
 <h2>2. Anúncios (Google AdMob)</h2>
 <p>O jogo mostra anúncios por meio do Google Mobile Ads SDK (AdMob), do Google:</p>
 <ul>
-  <li><strong>anúncios com prêmio</strong>, que você escolhe ver: para reviver, dobrar as moedas de uma partida, abrir o baú diário, ganhar níveis da oficina, provar o Tiro extra ou liberar e experimentar um herói. Recusar não atrapalha o jogo;</li>
-  <li><strong>anúncios no fim da partida</strong>: a partir da 4ª partida, no máximo a cada 2 partidas e com pelo menos 3 minutos entre um e outro, e nunca no meio de uma partida. Quem compra "Remover anúncios" não os vê mais.</li>
+  <li><strong>anúncios com prêmio</strong>, que você escolhe ver: para reviver, dobrar as moedas de uma partida, abrir os baús da bruxa, ganhar níveis da oficina ou trocar as cartas oferecidas. Recusar não atrapalha o jogo;</li>
+  <li><strong>anúncios no fim da partida</strong>: a partir da 4ª partida, no máximo a cada 2 partidas e com pelo menos 3 minutos entre um e outro. São no máximo 3 por dia nos capítulos e 3 por dia na pista infinita. Eles nunca passam no meio de uma partida nem logo depois de você perder um capítulo. Quem já comprou qualquer coisa na loja, inclusive o "Remover anúncios", não os vê.</li>
 </ul>
+<p><strong>Durante a fase de testes,</strong> o jogo usa os anúncios de teste do Google, então os anúncios que você vê são de amostra. O SDK do AdMob continua funcionando como descrito abaixo.</p>
 <p>Para mostrar, medir e proteger os anúncios contra fraude, <strong>o SDK do AdMob coleta e compartilha automaticamente</strong> com o Google:</p>
 <ul>
   <li>o endereço IP, que pode indicar a localização aproximada;</li>
@@ -176,50 +228,88 @@
 </ul>
 <p>Esses dados vão <strong>criptografados</strong>. O Google pode tratá-los em outros países, inclusive nos Estados Unidos, conforme a política de privacidade dele: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Como o Google usa dados de apps que usam os serviços dele: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 <p>O jogo em si não pede a sua localização, contatos, fotos, microfone nem outra permissão para ler dados pessoais.</p>
+<h2>Estatísticas de uso</h2>
+<p>Para saber o que melhorar no jogo (onde os jogadores travam, quanto dura uma partida, o que a encerra e se o jogo roda bem em cada celular), o jogo anota como ele é jogado e manda essas anotações para o <strong>PostHog</strong> (PostHog, Inc., 2261 Market St., #4008, San Francisco, CA 94114, Estados Unidos), que as trata só em nosso nome.</p>
+<ul>
+  <li><strong>O que vai:</strong> acontecimentos do jogo, como a primeira abertura (com o idioma do jogo), o começo e o fim das sessões, os passos do tutorial, o começo e o fim das partidas e dos capítulos (o seu herói, a manobra e as melhorias, o tempo, a distância, o nível, a onda, as moedas e o que encerrou a partida), a saída do jogo no meio de uma partida e a volta a ela (o capítulo, a onda, o tempo e o herói), as cartas oferecidas e escolhidas, os poderes usados, a energia gasta e ganha, os baús abertos, o equipamento e os materiais ganhos e melhorados, os níveis da oficina, os heróis liberados, as telas da loja e do dano abertas, os ajustes mudados, os anúncios vistos, as compras (só o produto e se a compra foi concluída, cancelada, ficou pendente ou deu erro), os quadros por segundo e a memória usada na partida (com a memória do seu celular em faixa e a qualidade gráfica), e o tipo dos erros que acontecem. Cada anotação leva a data e a hora dela, a versão do jogo, a plataforma, a data em que você instalou o jogo e quantos dias se passaram desde então. As contagens que se somam com os dias, como quantas partidas você já jogou, vão em faixas (por exemplo, "6-10"), e não exatas.</li>
+  <li><strong>O que não vai:</strong> seu nome, e-mail, contatos, localização, identificador de publicidade, identificador do aparelho, modelo do celular, dados de pagamento, idade, faixa de idade ou ano de nascimento. O jogo não grava a sua tela e não captura toques nem telas sozinho: manda só os acontecimentos acima.</li>
+  <li><strong>O número:</strong> um número aleatório criado pelo jogo, que <strong>muda todo dia</strong>. Ele não está ligado ao seu nome, à sua conta Google nem ao seu aparelho, e <strong>nós não ligamos as anotações de dias diferentes a você</strong>.</li>
+  <li><strong>Quando:</strong> as anotações ficam no aparelho durante a partida e são mandadas em lote só no fim da partida e quando você sai do jogo.</li>
+  <li><strong>Onde e por quanto tempo:</strong> o PostHog as guarda na União Europeia (Frankfurt) por até 1 ano. Como em qualquer conexão com a internet, as anotações chegam ao PostHog a partir do seu endereço IP; o PostHog está configurado para descartá-lo e não estimar a sua localização com ele.</li>
+  <li><strong>A sua escolha:</strong> no Reino Unido, no Espaço Econômico Europeu e na Suíça, o jogo pede a sua permissão antes de mandar qualquer anotação. Nos outros lugares, a medição começa ligada se você tem 18 anos ou mais (item 9). Você pode desligar a <strong>Medição de uso</strong> nos ajustes do jogo quando quiser: nada mais é anotado nem mandado, e as anotações que ainda esperavam no aparelho são apagadas.</li>
+  <li>Nós não usamos essas estatísticas para publicidade, nem as vendemos ou compartilhamos.</li>
+</ul>
 <h2>3. Suas escolhas sobre os anúncios</h2>
 <ul>
   <li><strong>Reino Unido, Espaço Econômico Europeu e Suíça:</strong> o jogo pede o seu consentimento antes de usar dados para anúncios personalizados, pela mensagem de consentimento do Google. Sem o consentimento, o Google ainda pode mostrar anúncios limitados ou não personalizados. A escolha pode ser mudada a qualquer momento pela linha <strong>"Opções de anúncios"</strong>, no menu da tela inicial.</li>
   <li><strong>Estados Unidos:</strong> dependendo do estado, você pode recusar a "venda" ou o "compartilhamento" dos seus dados pessoais para publicidade direcionada. Abra o menu da tela inicial, toque em <strong>"Opções de anúncios"</strong> e escolha "Do Not Sell or Share My Personal Information".</li>
   <li>A linha "Opções de anúncios" aparece no menu onde a lei exige.</li>
   <li><strong>Em qualquer lugar:</strong> você pode apagar ou trocar o ID de publicidade nas configurações do Android (em geral, <em>Configurações &gt; Google &gt; Anúncios</em> ou <em>Configurações &gt; Privacidade &gt; Anúncios</em>). Sem ele, os anúncios deixam de ser personalizados.</li>
-  <li><strong>Sem anúncios no fim das partidas:</strong> a compra "Remover anúncios", na loja do jogo.</li>
+  <li><strong>Sem anúncios no fim das partidas:</strong> qualquer compra na loja do jogo os tira, inclusive a "Remover anúncios". O jogo confere as compras guardadas com o seu progresso (item 1).</li>
 </ul>
 <h2>4. Compras (Google Play)</h2>
-<p>As compras dentro do jogo (pacotes de moedas, heróis, manobras, duplicador de moedas e remover anúncios) são feitas pelo <strong>sistema de pagamentos do Google Play</strong>:</p>
+<p>As compras dentro do jogo (a oferta inicial, pacotes de moedas, pacotes de peças, manobras e a 2ª vaga de manobra, duplicador de moedas e remover anúncios) são feitas pelo <strong>sistema de pagamentos do Google Play</strong>:</p>
 <ul>
   <li>quem processa o pagamento é o Google, conforme os termos e a política de privacidade do Google Play;</li>
   <li><strong>nós não recebemos</strong> o número do seu cartão, o seu nome nem os seus dados de pagamento;</li>
-  <li>o jogo recebe do Google só a confirmação da compra (qual produto e um código da compra) e a guarda no aparelho, como no item 1.</li>
+  <li>o jogo recebe do Google só a confirmação da compra (qual produto e um código da compra) e a guarda como no item 1.</li>
 </ul>
-<p>Nada do que a loja vende é sorteado.</p>
-<p>Como as compras passam pelo Google Play, o jogo também inicia os serviços do Google Play Games ao abrir. O jogo não faz login e não recebe o seu perfil do Play Games. O Google pode coletar dados de diagnóstico e de uso desses serviços, conforme a política de privacidade dele.</p>
-<h2>5. Por quanto tempo os dados ficam, e como apagar</h2>
+<p>Nada do que a loja vende é sorteado: o pacote de peças mostra as peças, e você escolhe o espaço antes de pagar.</p>
+<p>As estatísticas de uso anotam qual produto foi comprado e se a compra foi concluída, cancelada, ficou pendente ou deu erro, nunca os seus dados de pagamento.</p>
+<p>Como as compras passam pelo Google Play, o jogo também inicia os serviços do Google Play Games quando abre. O jogo não faz login e não recebe o seu perfil do Play Games. O Google pode coletar dados de diagnóstico e de uso desses serviços, conforme a política de privacidade dele.</p>
+<h2>5. O backup do Android</h2>
+<p>Se o backup estiver ligado nas configurações do celular, o Android pode copiar de tempos em tempos o arquivo do progresso do jogo (o progresso, os ajustes e os registros das compras, como no item 1) para a sua conta Google, e devolvê-lo quando você reinstalar o jogo ou configurar um celular novo.</p>
 <ul>
-  <li><strong>Os dados do jogo</strong> ficam no aparelho até você desinstalar o jogo ou limpar os dados dele nas configurações do Android. O backup do próprio Android pode guardar uma cópia na sua conta Google; isso se controla nas configurações do Android.</li>
-  <li><strong>Nós não guardamos cópia</strong> dos seus dados, então não há nada do nosso lado para apagar. Mesmo assim, você pode nos escrever com qualquer pedido.</li>
-  <li><strong>Os dados coletados pelo Google</strong> para anúncios e pagamentos são guardados e apagados conforme as regras do Google. Veja as ferramentas em <a href="https://myaccount.google.com">https://myaccount.google.com</a> e o item 3 acima.</li>
+  <li><strong>Só esse arquivo</strong> entra. O seu ano de nascimento, as estatísticas de uso e os registros internos do jogo ficam de fora.</li>
+  <li>No Android 9 ou mais novo, com bloqueio de tela, o Google criptografa esse backup com o seu PIN, padrão ou senha. O Google o guarda conforme a política de privacidade dele, e <strong>nós nunca o recebemos</strong>.</li>
+  <li>Você liga ou desliga o backup nas configurações do Android (em geral, <em>Configurações &gt; Google &gt; Backup</em> ou <em>Configurações &gt; Sistema &gt; Backup</em>).</li>
 </ul>
-<h2>6. Bases legais (Reino Unido e Espaço Econômico Europeu)</h2>
+<h2>6. Por quanto tempo os dados ficam, e como apagar</h2>
 <ul>
-  <li><strong>Consentimento:</strong> anúncios personalizados. Ele pode ser retirado a qualquer momento em "Opções de anúncios".</li>
+  <li><strong>Os dados do jogo</strong> ficam no aparelho até você desinstalar o jogo ou limpar os dados dele nas configurações do Android.</li>
+  <li><strong>O backup do Android</strong> fica na sua conta Google pelas regras do Android, e se controla nas configurações do Android (item 5).</li>
+  <li>Fora as estatísticas de uso, <strong>nós não guardamos cópia</strong> dos seus dados, então não há mais nada do nosso lado para apagar. Mesmo assim, você pode nos escrever com qualquer pedido.</li>
+  <li><strong>As estatísticas de uso</strong> ficam no PostHog por até 1 ano e depois são apagadas. Como o número delas muda todo dia e não está ligado ao seu nome nem à sua conta, não temos como saber com certeza quais anotações são suas para apagá-las. Desligar a Medição de uso para a coleta e apaga as anotações que esperavam no aparelho.</li>
+  <li><strong>Os dados coletados pelo Google</strong> para anúncios, pagamentos e o Play Games são guardados e apagados conforme as regras do Google. Veja as ferramentas em <a href="https://myaccount.google.com">https://myaccount.google.com</a> e o item 3 acima.</li>
+</ul>
+<h2>7. Bases legais</h2>
+<p><strong>Reino Unido e Espaço Econômico Europeu:</strong></p>
+<ul>
+  <li><strong>Consentimento:</strong> anúncios personalizados, que você pode retirar a qualquer momento em "Opções de anúncios"; e as estatísticas de uso, que o jogo pede antes de mandar qualquer anotação e que você pode desligar a qualquer momento em <strong>Ajustes → Medição de uso</strong>.</li>
   <li><strong>Contrato:</strong> entregar e restaurar as suas compras.</li>
   <li><strong>Interesse legítimo:</strong> anúncios não personalizados, que mantêm o jogo gratuito, e a proteção dos anúncios contra fraude.</li>
 </ul>
-<h2>7. Seus direitos</h2>
+<p><strong>Brasil (LGPD, Lei nº 13.709/2018):</strong></p>
+<ul>
+  <li><strong>Legítimo interesse</strong> (art. 7º, IX): mostrar os anúncios que mantêm o jogo gratuito, com os dados que o SDK do AdMob coleta (item 2), e proteger os anúncios contra fraude. Você pode se opor a qualquer momento apagando ou trocando o ID de publicidade (item 3) ou escrevendo para nós.</li>
+  <li><strong>Legítimo interesse</strong> (art. 7º, IX): as estatísticas de uso, para melhorar o jogo (veja "Estatísticas de uso"). Você pode se opor a qualquer momento desligando <strong>Ajustes → Medição de uso</strong>.</li>
+  <li><strong>Execução de contrato</strong> (art. 7º, V): entregar e restaurar as suas compras.</li>
+</ul>
+<h2>8. Seus direitos</h2>
 <p>Dependendo de onde você mora (por exemplo, pela UK GDPR, pelo GDPR europeu, pelas leis de privacidade dos estados americanos, como a da Califórnia, ou pela LGPD brasileira, Lei nº 13.709/2018), você pode pedir acesso, correção, eliminação ou uma cópia dos seus dados, se opor ou limitar o uso, retirar o consentimento e recusar a publicidade direcionada. Ninguém é tratado de forma diferente por usar esses direitos.</p>
 <ul>
-  <li>Como <strong>nós não guardamos dados seus fora do seu aparelho</strong>, os dados do jogo ficam sob o seu controle (item 5), e os coletados pelo Google se controlam pelas ferramentas do Google.</li>
+  <li><strong>No Brasil</strong> (LGPD, art. 18), você pode nos pedir a confirmação de que tratamos os seus dados; o acesso, a correção, a anonimização, o bloqueio ou a eliminação deles; a portabilidade; a informação de com quem são compartilhados; e a revogação do consentimento. Você também pode se opor ao tratamento feito por legítimo interesse, nos termos da lei. Os pedidos são gratuitos.</li>
+  <li>Fora as estatísticas de uso, ligadas só a um número que muda todo dia (veja "Estatísticas de uso"), <strong>nós não guardamos os seus dados</strong>: os dados do jogo ficam sob o seu controle, no seu aparelho e, com o backup ligado, na sua conta Google (itens 5 e 6), e os coletados pelo Google se controlam pelas ferramentas do Google.</li>
   <li>Para qualquer pedido ou dúvida, escreva para o contato abaixo.</li>
-  <li>No Reino Unido, você pode reclamar ao Information Commissioner's Office (<a href="https://ico.org.uk">https://ico.org.uk</a>). No Espaço Econômico Europeu, à autoridade de proteção de dados do seu país. No Brasil, à ANPD.</li>
+  <li>No Reino Unido, você pode reclamar ao Information Commissioner's Office (<a href="https://ico.org.uk">https://ico.org.uk</a>). No Espaço Econômico Europeu, à autoridade de proteção de dados do seu país. No Brasil, você pode peticionar à ANPD (a Autoridade Nacional de Proteção de Dados) e aos órgãos de defesa do consumidor.</li>
 </ul>
-<h2>8. Crianças</h2>
-<p>O jogo não é direcionado a crianças com menos de 13 anos, e não coletamos de propósito dados pessoais delas. O Google também aplica proteções próprias aos anúncios para contas Google de menores de 18 anos. Se você é pai, mãe ou responsável e acha que uma criança nos enviou dados pessoais, fale conosco pelo contato abaixo.</p>
-<h2>9. Segurança</h2>
-<p>O jogo não envia seus dados para servidores nossos. O SDK de anúncios e o Google Play se comunicam com o Google por conexões criptografadas.</p>
-<h2>10. Mudanças nesta política</h2>
+<h2>9. Crianças</h2>
+<p>O jogo é feito para quem tem 13 anos ou mais, mas sabemos que jogadores mais novos podem encontrá-lo. Na primeira vez que você abre o jogo, ele pergunta o seu ano de nascimento, sem sugerir resposta, para mostrar anúncios adequados à sua idade e deixar a medição de uso desligada para menores de 13 anos. O jogo funciona igual com qualquer resposta, e o ano fica só no aparelho (item 1).</p>
+<ul>
+  <li><strong>Menos de 13 anos:</strong> os anúncios nunca são personalizados e o identificador de publicidade não é usado (o tratamento do Google para crianças), a medição de uso fica desligada, e não coletamos de propósito dados pessoais seus.</li>
+  <li><strong>13 a 17 anos:</strong> os anúncios nunca são personalizados, e a medição de uso começa desligada. Você pode ligá-la em <strong>Ajustes → Medição de uso</strong>.</li>
+  <li>O Google também aplica proteções próprias aos anúncios para contas Google de menores de 18 anos.</li>
+  <li><strong>No Brasil</strong> (LGPD, art. 14), o melhor interesse da criança e do adolescente vem primeiro. Nós não montamos perfil de ninguém, e jogar não depende de nos dar nenhum dado pessoal.</li>
+  <li>Se você é pai, mãe ou responsável e acha que uma criança nos enviou dados pessoais, fale conosco pelo contato abaixo.</li>
+</ul>
+<h2>10. Segurança</h2>
+<p>O jogo não tem servidor próprio. As estatísticas de uso vão para o PostHog por uma conexão criptografada (HTTPS). O SDK de anúncios, o Google Play e o Google Play Games se comunicam com o Google por conexões criptografadas.</p>
+<h2>11. Mudanças nesta política</h2>
 <p>Se o jogo mudar o jeito de usar dados, esta página será atualizada antes de a mudança chegar ao jogo, e a data no topo vai mudar.</p>
-<h2>11. Contato</h2>
-<p>NKgouveia Studios, Brasil — NKgouveia2026@gmail.com</p>
+<h2>12. Contato</h2>
+<p><strong>Controlador dos dados</strong> (quem responde por eles): Nikolas Franklin Gouveia, pessoa física no Brasil, que publica jogos com o nome NKgouveia Studios.</p>
+<p><strong>E-mail:</strong> NKgouveia2026@gmail.com</p>
+<p>Este e-mail é também o canal para os pedidos sobre os seus dados pessoais pela LGPD.</p>
 </section>
 
 <footer><a href="terms.html">Terms of Service / Termos de Serviço</a></footer>
